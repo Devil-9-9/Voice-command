@@ -1,0 +1,38 @@
+VOICE CLICKER AI - UPLOAD REPORT
+
+Is zip ko phone ke file manager mein EXTRACT kijiye.
+Andar wali voice2.zip ko EXTRACT MAT kijiye.
+
+FILES AUR UNKI JAGAH (nayi GitHub repository)
+1. voice2.zip      -> "Upload files" se waise hi upload karein (Android app ka code)
+2. api/command.js  -> "Create new file", naam likhein: api/command.js , phir code paste karein
+3. build.yml       -> "Create new file", naam likhein: .github/workflows/build.yml , phir code paste karein
+4. REPORT.txt      -> upload karne ki zarurat nahin
+
+Order: pehle 1, phir 2, aakhir mein 3 (3 commit hote hi build shuru hoga).
+
+VERCEL
+- Is repository ko naye project ki tarah import karein. Framework: Other
+- Environment Variables (type: Secret):
+    GROQ_API_KEY   = console.groq.com wali key
+    APP_PASSWORD   = aapka banaya hua password
+- Redeploy karein.
+
+PHONE (Android 11 ya naya)
+- GitHub > Actions mein green tick ka wait karein, phir Releases se app-debug.apk download karein.
+- Play Protect scan pause karein, install karein, scan turant wapas ON karein.
+- Settings > Apps > Voice Clicker AI > 3 dots > Allow restricted settings
+- App mein Vercel link aur password daalein, teeno permissions dein, "Start floating mic" dabayein.
+
+TEST (isi order mein)
+1. Build pass hua?
+2. "Tap centre 5 times"
+3. "Swipe left"
+4. "Tap Settings"
+5. Game mein "Tap Play"
+Rokne ke liye: mic bubble ko long-press karein.
+
+DHYAAN
+- Android code abhi compile/test nahin hua hai.
+- OCR sirf English (Latin) text padhta hai.
+- Banking, payment ya password screen par use na karein.
